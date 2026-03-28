@@ -1,0 +1,61 @@
+{
+  "name": "claw-backup",
+  "version": "1.0.0",
+  "description": "Automated backup and disaster recovery for OpenClaw workspaces. Schedule backups to S3, Backblaze B2, or local storage. Restore in minutes.",
+  "author": "Simon <simon@openclaw.org>",
+  "license": "MIT",
+  "category": "backup",
+  "tags": [
+    "backup",
+    "disaster-recovery",
+    "s3",
+    "b2",
+    "automation",
+    "security",
+    "storage"
+  ],
+  "requires": {
+    "openclaw": ">=2026.1.0",
+    "python": ">=3.8"
+  },
+  "commands": [
+    "backup init",
+    "backup create",
+    "backup restore",
+    "backup schedule",
+    "backup verify",
+    "backup list",
+    "backup delete",
+    "backup export"
+  ],
+  "homepage": "https://github.com/simon/claw-backup",
+  "repository": "https://github.com/simon/claw-backup",
+  "readme": "SKILL.md",
+  "keywords": [
+    "backup",
+    "disaster recovery",
+    "s3",
+    "backblaze",
+    "aws",
+    "automation",
+    "workspace protection"
+  ],
+  "openclaw": {
+    "min_version": "2026.1.0",
+    "platforms": ["linux", "macos", "windows"],
+    "features": [
+      "multiple storage backends",
+      "scheduled backups",
+      "incremental backups",
+      "encryption",
+      "compression"
+    ]
+  },
+  "security": {
+    "encrypts_credentials": true,
+    "no_external_network_calls": false,
+    "no_binary_dependencies": true,
+    "local_only_data": true,
+    "verified_publisher": false
+  }
+}
